@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Node
+node_modules/
+build/
+.env
+
+# Data
+offline_store/
+*.jsonl
+
+# OS
+.DS_Store
